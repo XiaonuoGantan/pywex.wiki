@@ -1,0 +1,1 @@
+Welcome! pywex is "yet another Python web framework focused on simplicity, speed and extensibility". The YAGNI principal is applied throughout the whole codebase to keep complex things simple and simple things trivial.
